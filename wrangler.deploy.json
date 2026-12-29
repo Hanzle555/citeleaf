@@ -1,0 +1,23 @@
+{
+  // 独立部署用配置：不依赖 ChatGPT Sites，可直接 `wrangler deploy --config wrangler.deploy.json`。
+  // 构建产物来自 `node node_modules/vinext/dist/cli.js build`。
+  "name": "cite3",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "dist/client"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "citeleaf-db",
+      "database_id": "8385c12a-270a-4f3f-8b22-897c9234c9ec"
+    }
+  ]
+}

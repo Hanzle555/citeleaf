@@ -1,0 +1,49 @@
+dialog.wide{width:min(730px,95vw)}
+dialog.wide section{height:min(780px,90dvh)}
+.dbTabs,.dbActions,.dbProgress,.keyTitle,.keyAction,.dbLine label,.dbState{display:flex;align-items:center;gap:12px}
+.dbTabs{padding:0 24px;gap:26px;border-bottom:1px solid var(--line)}
+.dbTabs button{border-bottom:2px solid transparent;font-size:.89rem;color:var(--secondary);padding:14px 0;gap:6px}
+.dbTabs button[aria-pressed=true]{border-color:var(--orange);color:#b84225;font-weight:600}
+.dbTabs svg,.dbBody svg,.dbActions svg{width:16px;height:16px}
+.dbActions,.dbProgress,.dbError{padding:12px 24px;font-size:.86rem}
+.dbActions{border-bottom:1px solid var(--line)}
+.dbActions .linebtn,.dbProgress button,.keyTitle a{margin-left:auto}
+.dbLink,.dbProgress button{font-size:.82rem;color:#b6462b}
+.dbLink:hover{text-decoration:underline}
+.dbActions .linebtn,.dbBody .linebtn{padding:7px 11px;font-size:.83rem;border-radius:9px}
+.dbProgress{background:#fbf5f1;color:#78442e;font-size:.82rem}
+.dbBody{flex:1;padding-top:14px;scrollbar-gutter:stable}
+.dbBody p{font-size:.86rem;line-height:1.7}
+.dbBody small{display:block;font-size:.8rem;color:#6d6d67}
+.dbLine{display:grid;grid-template-columns:1fr minmax(115px,42%) auto;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.9rem}
+.dbLine label{cursor:pointer}
+.dbLine>small{text-align:right;color:#888780}
+.dbState{gap:3px 8px;flex-wrap:wrap;font-size:.77rem}
+.dbLine .dbState{justify-content:flex-end;text-align:right}
+.dbState b{display:inline-block;padding:1px 8px;border-radius:8px;font-weight:550}
+.dbState small{font-size:.76rem}
+.dbState .ok{color:#11685b;background:#e7f6f1}
+.dbState .busy{color:#325da6;background:#edf4ff}
+.dbState .warn{color:#99500d;background:#fff4e2}
+.dbState .bad{color:#b33824;background:#fff0eb}
+.keyItem{padding:10px 0 18px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.keyTitle a{display:inline-flex;gap:3px;align-items:center;color:#ad482c;font-size:.85rem}
+.keyItem summary,.keyItem ol{font-size:.84rem;color:var(--secondary);margin:4px 0 8px}
+.keyItem ol{padding-left:22px}
+.dbBody .keyAction input{margin:0;flex:1;font-size:.88rem}
+.keyAction,.keyItem .dbState{margin-top:10px}
+.extraKeys{padding-top:8px}
+@media(max-width:560px){
+ dialog.wide header,dialog.wide footer{padding:12px 16px}
+ .dbTabs,.dbActions,.dbProgress,.dbError{padding-left:15px;padding-right:15px;gap:8px}
+ .dbTabs{justify-content:space-between}
+ .dbTabs button,.dbActions,.dbActions button,.dbProgress{font-size:.8rem}
+ .dbTabs svg,.dbActions svg{display:none}
+ .dbBody{scrollbar-gutter:auto}
+ .dbLine{grid-template-columns:1fr auto;gap:4px 9px}
+ .dbLine>.linebtn{grid-area:1/2}
+ .dbLine .dbState,.dbLine>small{grid-column:1/-1;justify-content:flex-start;text-align:left;margin-left:29px}
+ .keyAction{gap:6px}
+ .keyTitle{gap:5px;font-size:.91rem}
+ .keyTitle a{font-size:.8rem}
+}
